@@ -1,0 +1,2 @@
+NumPy version: 2.2.6
+NumPy location: /home/ego/.local/lib/python3.13/site-packages/numpy/__init__.py

@@ -172,7 +172,7 @@ Contributions welcome! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guideli
 
 ## 📄 License
 
-[Your License Here - See LICENSE file]
+https://github.com/CharlesMcGowen/ONumpy/blob/main/LICENSE
 
 ## 🙏 Acknowledgments
 
